@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hey there, I'm Atul Pathak 👋
 
-<!--
-**atulgotthis/atulgotthis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring web developer. Curious explorer. Design enthusiast.**
 
-Here are some ideas to get you started:
+I like the web from every angle: how it looks, how it works, and why it feels good (or frustrating) to use. One day I'm playing with colours and layouts, the next I'm finding out what happens behind that "Submit" button.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎨 **Designing:** interfaces that are clean, friendly and a little bit fun
+- 💻 **Building:** with HTML, CSS and JavaScript, one project at a time
+- 🔍 **Exploring:** animations, responsive design, accessibility and back-end basics
+- 🚀 **Goal:** to turn ideas into websites people enjoy coming back to
+
+> *"Design it with heart, build it with logic, break it, learn, repeat."*
+
+📫 **Let's connect:** [LinkedIn](your-link) · [Portfolio](your-link) · [Email](atulgotthis@gmail.com)
